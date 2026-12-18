@@ -249,7 +249,7 @@ certain one. Every training is saved under its own id, so nothing is overwritten
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph browser [Browser]
         UI[Next.js app]
         DEC[Decoder in TypeScript]
@@ -270,20 +270,20 @@ flowchart LR
     CORE <--> RUNS
 ```
 
-```
-src/models/      layers, the three models, losses, Adam, trainer, metrics, judge, latent space, plots
-src/api/         FastAPI
-experiments/     configs, runner, saved runs, the trained models that come with the project
-benchmarks/      everything behind the tables above
-web/             Next.js app
-tests/           Python tests, on made-up patterns, so that nothing is downloaded
-```
+| Folder | What is in it |
+|---|---|
+| [`src/models/`](src/models) | Layers, the three models, losses, Adam, trainer, metrics, judge, latent space, plots |
+| [`src/api/`](src/api) | The web API |
+| [`experiments/`](experiments) | Configs, the runner, saved runs and the trained models that come with the project |
+| [`benchmarks/`](benchmarks) | Everything behind the tables above |
+| [`web/`](web) | The Next.js app |
+| [`tests/`](tests) | Python tests on made-up patterns, so that nothing is downloaded |
 
 ## Tests
 
 ```bash
 pip install -r requirements-dev.txt
-pytest                            # 85 tests, 99% coverage, no download
+pytest                   # 85 tests, 99% coverage
 npm --prefix web test
 ```
 
