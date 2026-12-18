@@ -1,0 +1,7 @@
+# The same network, but the image it sees is damaged and the one it has to give back is clean.
+name: denoising
+model_type: dae
+latent_dim: 32
+noise: gaussian
+noise_level: 0.2
+epochs: 30

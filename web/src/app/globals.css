@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-edge: "Barlow Condensed", "Barlow", sans-serif;
+  --font-heading: "Barlow", system-ui, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * A photographer's light table. By day it is milky white under black film, by night it is the
+ * darkroom with its amber safelight.
+ *   table   the lit glass that everything lies on
+ *   film    black film base. Pictures are on it in both themes
+ *   print   the numbers that the maker prints along the edge of the film
+ *   mask    the orange of colour negatives: chosen, best, can be pressed
+ *   grey    the second line in a chart
+ */
+:root {
+  --table: #e9edee;
+  --sleeve: #f9fbfb;
+  --film: #141617;
+  --print: #f0b23c;
+  --hole: var(--table);
+  --ink: #1a1e20;
+  --fog: #566166;
+  --mask: #b04a08;
+  --grey: #6d7a80;
+
+  --background: var(--table);
+  --foreground: var(--ink);
+  --card: var(--sleeve);
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #ffffff;
+  --secondary: #dbe1e3;
+  --secondary-foreground: var(--ink);
+  --muted: #dde3e5;
+  --muted-foreground: var(--fog);
+  --accent: #d8dfe1;
+  --accent-foreground: var(--ink);
+  --destructive: #a6261d;
+  --border: #1a1e201f;
+  --input: #1a1e2050;
+  --ring: #c9691f;
+  --radius: 0.25rem;
+}
+
+.dark {
+  --table: #171211;
+  --sleeve: #211a18;
+  --film: #060505;
+  --hole: #56453f;
+  --ink: #f1e7e2;
+  --fog: #b09f98;
+  --mask: #ff9347;
+  --grey: #9c8c86;
+
+  --popover: #2a211f;
+  --primary: var(--mask);
+  --primary-foreground: #2b1103;
+  --secondary: #322725;
+  --muted: #2c2220;
+  --accent: #362a27;
+  --destructive: #ff8573;
+  --border: #ffe9df1c;
+  --input: #ffe9df45;
+  --ring: #e07f3a;
+}
+
+@theme inline {
+  --color-film: var(--film);
+  --color-print: var(--print);
+  --color-mask: var(--mask);
+  --color-grey: var(--grey);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    scrollbar-width: thin;
+    scrollbar-color: var(--input) transparent;
+  }
+  html {
+    @apply font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-background text-foreground text-sm;
+  }
+  table,
+  .figures {
+    font-variant-numeric: tabular-nums;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility field {
+  height: 2.5rem;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--input);
+  background: var(--popover);
+  padding-inline: 0.75rem;
+  outline: none;
+  &:focus-visible {
+    border-color: var(--ring);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 40%, transparent);
+  }
+  &[aria-invalid="true"] {
+    border-color: var(--destructive);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Perforation holes: the table shines through them. */
+@utility holes {
+  height: 0.75rem;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0 0.375rem,
+    var(--hole) 0.375rem 0.75rem,
+    transparent 0.75rem 1.125rem
+  );
+  background-size: 100% 0.4rem;
+  background-position: 0 center;
+  background-repeat: no-repeat;
+}
+
+/* Waits a moment, so that a fast answer does not make the page flicker. */
+@utility appear {
+  animation: appear 200ms cubic-bezier(0.23, 1, 0.32, 1) 150ms both;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}

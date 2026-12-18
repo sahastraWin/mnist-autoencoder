@@ -1,0 +1,5 @@
+# Copies an image through 32 numbers.
+name: plain
+model_type: ae
+latent_dim: 32
+epochs: 30

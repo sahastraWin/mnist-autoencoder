@@ -1,0 +1,996 @@
+{
+  "measured_at": "2026-12-16T15:43:48+00:00",
+  "machine": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel, 24 threads, no GPU",
+  "tensorflow": "2.22.0",
+  "real_images": {
+    "mnist": {
+      "judge_accuracy": 0.9832,
+      "recognised": 0.9476,
+      "distance": 0.5474903574321388
+    },
+    "fashion_mnist": {
+      "judge_accuracy": 0.8722,
+      "recognised": 0.6379,
+      "distance": 0.1521669746271641
+    }
+  },
+  "configs": [
+    {
+      "dataset": "mnist",
+      "config": "vanilla_ae",
+      "seeds": 3,
+      "parameters": 476720,
+      "psnr": {
+        "mean": 23.702537536621094,
+        "std": 0.012828233219081497
+      },
+      "ssim": {
+        "mean": 0.9507546623547872,
+        "std": 0.000752755849979082
+      },
+      "reconstruction": {
+        "mean": 60.16317494710287,
+        "std": 0.11070940654376589
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.9552,
+        "std": 0.0033867388443752024
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.3525333333333333,
+        "std": 0.00473849483837782
+      },
+      "distance": {
+        "mean": 22.691009066729066,
+        "std": 0.8886981504165806
+      },
+      "seconds": {
+        "mean": 116.22356749999987,
+        "std": 4.560976197961632
+      },
+      "epochs": {
+        "mean": 30.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 17.63709259033203,
+        "std": 0.3115238543877327
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 14.33847459157308,
+        "std": 0.4251862111031829
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 12.508722305297852,
+        "std": 0.4224055610193771
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 11.305155754089355,
+        "std": 0.35923630880579366
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 10.519719123840332,
+        "std": 0.29428120324908663
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 22.66541290283203,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 16.743757247924805,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 13.328367233276367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 11.002104759216309,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.377156257629395,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "mnist",
+      "config": "denoising_ae",
+      "seeds": 3,
+      "parameters": 476720,
+      "psnr": {
+        "mean": 21.707997004191082,
+        "std": 0.04391121188348352
+      },
+      "ssim": {
+        "mean": 0.9253248969713846,
+        "std": 0.0009330856216713595
+      },
+      "reconstruction": {
+        "mean": 65.48309834798177,
+        "std": 0.29018122771692145
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.9551,
+        "std": 0.0013076696830621854
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.3484,
+        "std": 0.010520456263869925
+      },
+      "distance": {
+        "mean": 24.445678106653094,
+        "std": 0.6907729135475213
+      },
+      "seconds": {
+        "mean": 120.35271793333474,
+        "std": 5.311581944816178
+      },
+      "epochs": {
+        "mean": 30.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 22.507963180541992,
+        "std": 0.055394228516293
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 21.994417826334637,
+        "std": 0.06990470324940445
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 20.504889806111652,
+        "std": 0.07722411225016715
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 18.674346923828125,
+        "std": 0.07817098753697892
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 16.980091730753582,
+        "std": 0.0568117554703691
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 22.66541290283203,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 16.743757247924805,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 13.328367233276367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 11.002104759216309,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.377156257629395,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "mnist",
+      "config": "ae_2d",
+      "seeds": 3,
+      "parameters": 469010,
+      "psnr": {
+        "mean": 15.20200220743815,
+        "std": 0.0163235497240807
+      },
+      "ssim": {
+        "mean": 0.6968297561009725,
+        "std": 0.0036539173095980794
+      },
+      "reconstruction": {
+        "mean": 131.87393188476562,
+        "std": 0.6021618203127675
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.8041666666666667,
+        "std": 0.01255401662151736
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.7424,
+        "std": 0.06063695243001582
+      },
+      "distance": {
+        "mean": 40.31322263414368,
+        "std": 8.196375793637356
+      },
+      "seconds": {
+        "mean": 186.40599116666635,
+        "std": 5.589337196916468
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 13.657000859578451,
+        "std": 0.19786370764139535
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 11.747317632039389,
+        "std": 0.18892033598196892
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 10.949878056844076,
+        "std": 0.3728709427155456
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 10.709797541300455,
+        "std": 0.42309029870923887
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 10.625662485758463,
+        "std": 0.4152474083168052
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 22.66541290283203,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 16.743757247924805,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 13.328367233276367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 11.002104759216309,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.377156257629395,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "mnist",
+      "config": "vae_32d",
+      "seeds": 3,
+      "parameters": 480848,
+      "psnr": {
+        "mean": 21.230899810791016,
+        "std": 0.056336759375601425
+      },
+      "ssim": {
+        "mean": 0.9142143925031027,
+        "std": 0.001201680372999574
+      },
+      "reconstruction": {
+        "mean": 77.54473622639973,
+        "std": 0.4302781221136844
+      },
+      "kl": {
+        "mean": 23.858269373575848,
+        "std": 0.4015798363086275
+      },
+      "knn_accuracy": {
+        "mean": 0.9599,
+        "std": 0.0006082762530298188
+      },
+      "active_dimensions": {
+        "mean": 21.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.5260666666666667,
+        "std": 0.009470656436242085
+      },
+      "distance": {
+        "mean": 12.164000325413951,
+        "std": 0.6521402289065354
+      },
+      "seconds": {
+        "mean": 191.04592243333295,
+        "std": 2.7217005784637314
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 17.12494405110677,
+        "std": 0.1619532438831587
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 14.178773880004883,
+        "std": 0.10697052842592485
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 12.447853088378906,
+        "std": 0.13978991614169037
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 11.242184003194174,
+        "std": 0.177871141178426
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 10.408442179361979,
+        "std": 0.19584872703854705
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 22.66541290283203,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 16.743757247924805,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 13.328367233276367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 11.002104759216309,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.377156257629395,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "mnist",
+      "config": "vae",
+      "seeds": 3,
+      "parameters": 469268,
+      "psnr": {
+        "mean": 15.211098035176596,
+        "std": 0.05724949823331348
+      },
+      "ssim": {
+        "mean": 0.6939111948013306,
+        "std": 0.0037306046826327106
+      },
+      "reconstruction": {
+        "mean": 132.7554931640625,
+        "std": 1.104510503628855
+      },
+      "kl": {
+        "mean": 6.859045505523682,
+        "std": 0.07593864578677854
+      },
+      "knn_accuracy": {
+        "mean": 0.7998,
+        "std": 0.014666628787829834
+      },
+      "active_dimensions": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.7584,
+        "std": 0.02161110825478416
+      },
+      "distance": {
+        "mean": 25.548413558902137,
+        "std": 2.4293786645168947
+      },
+      "seconds": {
+        "mean": 189.96857356666806,
+        "std": 4.061229661508404
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 13.502436955769857,
+        "std": 0.17409420509548104
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 11.646068255106607,
+        "std": 0.20528976914304684
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 11.016239166259766,
+        "std": 0.23813359351387084
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 10.756970723470053,
+        "std": 0.19499510161957637
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 10.61719036102295,
+        "std": 0.17266668746846922
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 22.66541290283203,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 16.743757247924805,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 13.328367233276367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 11.002104759216309,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.377156257629395,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "config": "vanilla_ae",
+      "seeds": 1,
+      "parameters": 476720,
+      "psnr": {
+        "mean": 21.779644012451172,
+        "std": 0.0
+      },
+      "ssim": {
+        "mean": 0.8373269438743591,
+        "std": 0.0
+      },
+      "reconstruction": {
+        "mean": 211.1894989013672,
+        "std": 0.0
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.8415,
+        "std": 0.0
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.279,
+        "std": 0.0
+      },
+      "distance": {
+        "mean": 22.71155839015978,
+        "std": 0.0
+      },
+      "seconds": {
+        "mean": 115.03414870000051,
+        "std": 0.0
+      },
+      "epochs": {
+        "mean": 30.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 17.759042739868164,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 15.470328330993652,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 14.019987106323242,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 12.903890609741211,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 12.041746139526367,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 21.62459373474121,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 15.965256690979004,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 12.803839683532715,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 10.724809646606445,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.30028247833252,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "config": "denoising_ae",
+      "seeds": 1,
+      "parameters": 476720,
+      "psnr": {
+        "mean": 19.995746612548828,
+        "std": 0.0
+      },
+      "ssim": {
+        "mean": 0.8006022572517395,
+        "std": 0.0
+      },
+      "reconstruction": {
+        "mean": 215.53375244140625,
+        "std": 0.0
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.8398,
+        "std": 0.0
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.3764,
+        "std": 0.0
+      },
+      "distance": {
+        "mean": 16.275177683367076,
+        "std": 0.0
+      },
+      "seconds": {
+        "mean": 117.02435530000002,
+        "std": 0.0
+      },
+      "epochs": {
+        "mean": 30.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 20.702791213989258,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 20.710702896118164,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 19.47756576538086,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 17.575159072875977,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 15.710342407226562,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 21.62459373474121,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 15.965256690979004,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 12.803839683532715,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 10.724809646606445,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.30028247833252,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "config": "ae_2d",
+      "seeds": 1,
+      "parameters": 469010,
+      "psnr": {
+        "mean": 16.846759796142578,
+        "std": 0.0
+      },
+      "ssim": {
+        "mean": 0.6544960141181946,
+        "std": 0.0
+      },
+      "reconstruction": {
+        "mean": 246.44122314453125,
+        "std": 0.0
+      },
+      "kl": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.7157,
+        "std": 0.0
+      },
+      "active_dimensions": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.4684,
+        "std": 0.0
+      },
+      "distance": {
+        "mean": 21.670524265149766,
+        "std": 0.0
+      },
+      "seconds": {
+        "mean": 189.3762244999998,
+        "std": 0.0
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 14.561162948608398,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 12.649611473083496,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 11.780893325805664,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 11.521976470947266,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 11.309976577758789,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 21.62459373474121,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 15.965256690979004,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 12.803839683532715,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 10.724809646606445,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.30028247833252,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "config": "vae_32d",
+      "seeds": 1,
+      "parameters": 480848,
+      "psnr": {
+        "mean": 19.847837448120117,
+        "std": 0.0
+      },
+      "ssim": {
+        "mean": 0.7769246697425842,
+        "std": 0.0
+      },
+      "reconstruction": {
+        "mean": 224.59841918945312,
+        "std": 0.0
+      },
+      "kl": {
+        "mean": 14.960984230041504,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.8241,
+        "std": 0.0
+      },
+      "active_dimensions": {
+        "mean": 10.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.3984,
+        "std": 0.0
+      },
+      "distance": {
+        "mean": 17.04171399977048,
+        "std": 0.0
+      },
+      "seconds": {
+        "mean": 195.70618399999876,
+        "std": 0.0
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 16.284528732299805,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 14.267796516418457,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 13.003279685974121,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 12.018086433410645,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 11.231379508972168,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 21.62459373474121,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 15.965256690979004,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 12.803839683532715,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 10.724809646606445,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.30028247833252,
+        "std": 0.0
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "config": "vae",
+      "seeds": 1,
+      "parameters": 469268,
+      "psnr": {
+        "mean": 16.760828018188477,
+        "std": 0.0
+      },
+      "ssim": {
+        "mean": 0.6481072306632996,
+        "std": 0.0
+      },
+      "reconstruction": {
+        "mean": 249.0063018798828,
+        "std": 0.0
+      },
+      "kl": {
+        "mean": 6.735276699066162,
+        "std": 0.0
+      },
+      "knn_accuracy": {
+        "mean": 0.7125,
+        "std": 0.0
+      },
+      "active_dimensions": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "recognised": {
+        "mean": 0.5342,
+        "std": 0.0
+      },
+      "distance": {
+        "mean": 21.935624033177874,
+        "std": 0.0
+      },
+      "seconds": {
+        "mean": 189.84410029999708,
+        "std": 0.0
+      },
+      "epochs": {
+        "mean": 50.0,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.1": {
+        "mean": 14.518072128295898,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.2": {
+        "mean": 12.622435569763184,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.3": {
+        "mean": 11.856983184814453,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.4": {
+        "mean": 11.388164520263672,
+        "std": 0.0
+      },
+      "psnr_after_noise_0.5": {
+        "mean": 11.045797348022461,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.1": {
+        "mean": 21.62459373474121,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.2": {
+        "mean": 15.965256690979004,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.3": {
+        "mean": 12.803839683532715,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.4": {
+        "mean": 10.724809646606445,
+        "std": 0.0
+      },
+      "psnr_before_noise_0.5": {
+        "mean": 9.30028247833252,
+        "std": 0.0
+      }
+    }
+  ],
+  "beta_sweep": [
+    {
+      "beta": 0.1,
+      "psnr": 23.939247131347656,
+      "ssim": 0.9531508088111877,
+      "reconstruction": 60.8369140625,
+      "kl": 74.38238525390625,
+      "knn_accuracy": 0.9636,
+      "active_dimensions": 32.0,
+      "recognised": 0.2552,
+      "distance": 49.82515232767082,
+      "seconds": 198.12070250000033,
+      "epochs": 50.0,
+      "psnr_after_noise_0.1": 18.114866256713867,
+      "psnr_after_noise_0.2": 15.302000045776367,
+      "psnr_after_noise_0.3": 13.434335708618164,
+      "psnr_after_noise_0.4": 12.095304489135742,
+      "psnr_after_noise_0.5": 11.225666046142578,
+      "psnr_before_noise_0.1": 22.66541290283203,
+      "psnr_before_noise_0.2": 16.743757247924805,
+      "psnr_before_noise_0.3": 13.328367233276367,
+      "psnr_before_noise_0.4": 11.002104759216309,
+      "psnr_before_noise_0.5": 9.377156257629395
+    },
+    {
+      "beta": 0.5,
+      "psnr": 22.465312957763672,
+      "ssim": 0.9356683492660522,
+      "reconstruction": 69.83094787597656,
+      "kl": 35.21810531616211,
+      "knn_accuracy": 0.9605,
+      "active_dimensions": 28.0,
+      "recognised": 0.4582,
+      "distance": 14.951272937281715,
+      "seconds": 193.9959850999985,
+      "epochs": 50.0,
+      "psnr_after_noise_0.1": 18.127729415893555,
+      "psnr_after_noise_0.2": 15.13659954071045,
+      "psnr_after_noise_0.3": 13.112608909606934,
+      "psnr_after_noise_0.4": 11.685757637023926,
+      "psnr_after_noise_0.5": 10.759565353393555,
+      "psnr_before_noise_0.1": 22.66541290283203,
+      "psnr_before_noise_0.2": 16.743757247924805,
+      "psnr_before_noise_0.3": 13.328367233276367,
+      "psnr_before_noise_0.4": 11.002104759216309,
+      "psnr_before_noise_0.5": 9.377156257629395
+    },
+    {
+      "beta": 2.0,
+      "psnr": 19.801822662353516,
+      "ssim": 0.8786949515342712,
+      "reconstruction": 89.48310852050781,
+      "kl": 14.916534423828125,
+      "knn_accuracy": 0.9526,
+      "active_dimensions": 14.0,
+      "recognised": 0.6242,
+      "distance": 10.875008966677456,
+      "seconds": 213.68370329999743,
+      "epochs": 50.0,
+      "psnr_after_noise_0.1": 16.08774185180664,
+      "psnr_after_noise_0.2": 13.637259483337402,
+      "psnr_after_noise_0.3": 12.487873077392578,
+      "psnr_after_noise_0.4": 11.740910530090332,
+      "psnr_after_noise_0.5": 11.18355655670166,
+      "psnr_before_noise_0.1": 22.66541290283203,
+      "psnr_before_noise_0.2": 16.743757247924805,
+      "psnr_before_noise_0.3": 13.328367233276367,
+      "psnr_before_noise_0.4": 11.002104759216309,
+      "psnr_before_noise_0.5": 9.377156257629395
+    },
+    {
+      "beta": 4.0,
+      "psnr": 17.928781509399414,
+      "ssim": 0.816343367099762,
+      "reconstruction": 106.89457702636719,
+      "kl": 8.974662780761719,
+      "knn_accuracy": 0.9243,
+      "active_dimensions": 8.0,
+      "recognised": 0.6802,
+      "distance": 13.101597873563549,
+      "seconds": 212.98233569999866,
+      "epochs": 50.0,
+      "psnr_after_noise_0.1": 15.087092399597168,
+      "psnr_after_noise_0.2": 13.114068984985352,
+      "psnr_after_noise_0.3": 12.259828567504883,
+      "psnr_after_noise_0.4": 11.711615562438965,
+      "psnr_after_noise_0.5": 11.295869827270508,
+      "psnr_before_noise_0.1": 22.66541290283203,
+      "psnr_before_noise_0.2": 16.743757247924805,
+      "psnr_before_noise_0.3": 13.328367233276367,
+      "psnr_before_noise_0.4": 11.002104759216309,
+      "psnr_before_noise_0.5": 9.377156257629395
+    },
+    {
+      "beta": 10.0,
+      "psnr": 14.291994094848633,
+      "ssim": 0.6079586744308472,
+      "reconstruction": 156.43719482421875,
+      "kl": 2.8297059535980225,
+      "knn_accuracy": 0.7073,
+      "active_dimensions": 2.0,
+      "recognised": 0.6076,
+      "distance": 57.17139468347244,
+      "seconds": 192.63550860000032,
+      "epochs": 50.0,
+      "psnr_after_noise_0.1": 12.333372116088867,
+      "psnr_after_noise_0.2": 11.638432502746582,
+      "psnr_after_noise_0.3": 11.417016983032227,
+      "psnr_after_noise_0.4": 11.333440780639648,
+      "psnr_after_noise_0.5": 11.28874683380127,
+      "psnr_before_noise_0.1": 22.66541290283203,
+      "psnr_before_noise_0.2": 16.743757247924805,
+      "psnr_before_noise_0.3": 13.328367233276367,
+      "psnr_before_noise_0.4": 11.002104759216309,
+      "psnr_before_noise_0.5": 9.377156257629395
+    }
+  ]
+}

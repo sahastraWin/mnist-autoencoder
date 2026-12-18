@@ -1,0 +1,6 @@
+# The variational autoencoder with a code as long as the one of vanilla_ae.yaml.
+name: variational
+model_type: vae
+latent_dim: 32
+beta: 1.0
+epochs: 50

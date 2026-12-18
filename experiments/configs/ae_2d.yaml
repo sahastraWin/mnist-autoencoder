@@ -1,0 +1,6 @@
+# The plain autoencoder with a code as short as the one of vae.yaml. Comparing these two shows
+# what the KL term costs. Comparing 32 with 2 numbers would mostly show the length of the code.
+name: plain 2
+model_type: ae
+latent_dim: 2
+epochs: 50

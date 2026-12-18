@@ -1,0 +1,6 @@
+# Two numbers, so that every code can be shown on a map.
+name: variational 2
+model_type: vae
+latent_dim: 2
+beta: 1.0
+epochs: 50
